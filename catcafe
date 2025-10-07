@@ -1,0 +1,154 @@
+<!DOCTYPE catcoffee_chains SYSTEM "catcoffee.dtd">
+<catcoffee_chains>
+    <how_many>2</how_many>
+    <buildings>
+        <building name="FluffyPaws" location="street of cats 777, cat city">
+            <information>
+                <foundation_year>2020</foundation_year>
+                <owner>Patty Paws</owner>
+                <contact>
+                    <telephone>+34 699 30 20 30</telephone>
+                    <email>fluffycatscoffee@gmail.com</email>
+                    <web>https://www.fluffycatscoffee.com</web>
+                </contact>
+            </information>
+            <schedule>
+                <monday>9:00 - 18:00</monday>
+                <tuesday>9:00 - 18:00</tuesday>
+                <wednesday>9:00 - 18:00</wednesday>
+                <thursday>9:00 - 18:00</thursday>
+                <friday>9:00 - 18:00</friday>
+                <saturday>closed</saturday>
+                <sunday>closed</sunday>
+            </schedule>
+            <menu>
+                <category category_name="cold drinks">
+                    <product>
+                        <product_name>Coca Cola</product_name>
+                        <price>2.00</price>
+                    </product>
+                    <product>
+                        <product_name>Fanta</product_name>
+                        <price>2.20</price>
+                    </product>
+                </category>
+                <category category_name="snacks for cats">
+                    <product>
+                        <product_name>tuna can</product_name>
+                        <price>1.50</price>
+                    </product>
+                    <product>
+                        <product_name>chicken stick</product_name>
+                        <price>0.80</price>
+                    </product>
+                </category>
+            </menu>
+            <cats>
+                <cat id="1">
+                    <cat_name>Nala</cat_name>
+                    <gender>female</gender>
+                    <age>2</age>
+                    <type>persian</type>
+                    <color>cream</color>
+                    <eye_color>blue</eye_color>
+                    <personality>friendly</personality>
+                </cat>
+                 <cat id="2">
+                    <cat_name>Luna</cat_name>
+                    <gender>female</gender>
+                    <age>1</age>
+                    <type>egyptian</type>
+                    <color>pink</color>
+                    <eye_color>green</eye_color>
+                    <personality>agressive but accepts treats</personality>
+                </cat>
+            </cats>
+            <events>
+                <event>
+                    <event_name>adopt a friend</event_name>
+                    <date>12-10-2025</date>
+                    <time>15:00 - 18:00</time>
+                </event>
+                <event>
+                    <event_name>take your cat to socialize</event_name>
+                    <date>21-11-2025</date>
+                    <time>12:00 - 18:00</time>
+                </event>
+            </events>
+        </building>
+         <building name="FluffyCats" location="street of dogs 333, dog city">
+            <information>
+                <foundation_year>2022</foundation_year>
+                <owner>Lucy Tails</owner>
+                <contact>
+                    <telephone>+34 699 30 20 44</telephone>
+                    <email>fluffypawscoffee@gmail.com</email>
+                    <web>https://www.fluffypawscoffee.com</web>
+                </contact>
+            </information>
+            <schedule>
+                <monday>12:00 - 18:00</monday>
+                <tuesday>12:00 - 18:00</tuesday>
+                <wednesday>12:00 - 18:00</wednesday>
+                <thursday>12:00 - 18:00</thursday>
+                <friday>12:00 - 18:00</friday>
+                <saturday>closed</saturday>
+                <sunday>closed</sunday>
+            </schedule>
+            <menu>
+                <category category_name="hot drinks">
+                    <product>
+                        <product_name>coffee</product_name>
+                        <price>1.20</price>
+                    </product>
+                    <product>
+                        <product_name>Green Tea</product_name>
+                        <price>2.20</price>
+                    </product>
+                </category>
+                <category category_name="snacks for cats">
+                    <product>
+                        <product_name>tuna can</product_name>
+                        <price>1.50</price>
+                    </product>
+                    <product>
+                        <product_name>chicken stick</product_name>
+                        <price>0.80</price>
+                    </product>
+                </category>
+            </menu>
+            <cats>
+                <cat id="1">
+                    <cat_name>Mufasa</cat_name>
+                    <gender>male</gender>
+                    <age>2</age>
+                    <type>persian</type>
+                    <color>cream</color>
+                    <eye_color>blue</eye_color>
+                    <personality>not-friendly</personality>
+                </cat>
+                 <cat id="2">
+                    <cat_name>Scar</cat_name>
+                    <gender>male</gender>
+                    <age>1</age>
+                    <type>egyptian</type>
+                    <color>pink</color>
+                    <eye_color>green</eye_color>
+                    <personality>calm</personality>
+                </cat>
+            </cats>
+            <events>
+                <event>
+                    <event_name>adopt a friend</event_name>
+                    <date>12-10-2025</date>
+                    <time>15:00 - 18:00</time>
+                </event>
+                <event>
+                    <event_name>take your cat to socialize</event_name>
+                    <date>21-11-2025</date>
+                    <time>12:00 - 18:00</time>
+                </event>
+            </events>
+        </building>
+    </buildings>
+</catcoffee_chains>
