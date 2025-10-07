@@ -1,0 +1,50 @@
+<!ELEMENT catcoffee_chains (how_many, buildings*)>
+<!ELEMENT how_many (#PCDATA)>
+<!ELEMENT buildings (building*)>
+<!ELEMENT building (information, schedule, menu?, cats?, events?)>
+<!ATTLIST building
+    name CDATA #REQUIRED
+    location CDATA #REQUIRED>
+
+<!ELEMENT information (foundation_year, owner, contact?)>
+<!ELEMENT foundation_year (#PCDATA)>
+<!ELEMENT owner (#PCDATA)>
+<!ELEMENT contact (telephone, email, web)>
+<!ELEMENT telephone (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT web (#PCDATA)>
+
+<!ELEMENT schedule (monday, tuesday, wednesday, thursday, friday, saturday, sunday)>
+<!ELEMENT monday (#PCDATA)>
+<!ELEMENT tuesday (#PCDATA)>
+<!ELEMENT wednesday (#PCDATA)>
+<!ELEMENT thursday (#PCDATA)>
+<!ELEMENT friday (#PCDATA)>
+<!ELEMENT saturday (#PCDATA)>
+<!ELEMENT sunday (#PCDATA)>
+
+<!ELEMENT menu (category*)>
+<!ATTLIST category
+    category_name CDATA #REQUIRED>
+<!ELEMENT category (product*)>
+<!ELEMENT product (product_name, price)>
+<!ELEMENT product_name (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+
+<!ELEMENT cats (cat*)>
+<!ELEMENT cat (cat_name, gender, age, type, color, eye_color, personality)>
+<!ATTLIST cat
+    id CDATA #REQUIRED>
+<!ELEMENT cat_name (#PCDATA)>
+<!ELEMENT gender (#PCDATA)>
+<!ELEMENT age (#PCDATA)>
+<!ELEMENT type (#PCDATA)>
+<!ELEMENT color (#PCDATA)>
+<!ELEMENT eye_color (#PCDATA)>
+<!ELEMENT personality (#PCDATA)>
+
+<!ELEMENT events (event*)>
+<!ELEMENT event (event_name, date, time)>
+<!ELEMENT event_name (#PCDATA)>
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT time (#PCDATA)>
